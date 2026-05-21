@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/reactex/static/css/main.eeb78deb.css",
+    "main.js": "/reactex/static/js/main.39fd3e46.js",
+    "static/js/453.6bb9f666.chunk.js": "/reactex/static/js/453.6bb9f666.chunk.js",
+    "index.html": "/reactex/index.html",
+    "main.eeb78deb.css.map": "/reactex/static/css/main.eeb78deb.css.map",
+    "main.39fd3e46.js.map": "/reactex/static/js/main.39fd3e46.js.map",
+    "453.6bb9f666.chunk.js.map": "/reactex/static/js/453.6bb9f666.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.eeb78deb.css",
+    "static/js/main.39fd3e46.js"
+  ]
+}
